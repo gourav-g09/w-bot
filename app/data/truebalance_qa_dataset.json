@@ -1,0 +1,772 @@
+[
+    {
+        "id": 53245107231001,
+        "section_id": 53183550647577,
+        "question": "Is True Balance available on iOS?",
+        "answer": "Yes! True Balance is now available for iOS users. You can download the app directly from the App Store.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53245107231001-Is-True-Balance-available-on-iOS"
+    },
+    {
+        "id": 48617576209049,
+        "section_id": 48617489102361,
+        "question": "What is Super Saver EMI? And what are it’s benefits?",
+        "answer": "A Super Saver EMIs is a prepayment feature offered by True Credits Private Limited (True Credits) where you can prepay one or multiple EMIs in one go. This helps in: - Reducing the overall interest payable. - Shortening the loan tenure lowering financial pressure by more effectively managing cash flow. - It gives borrowers more control and flexibility over their repayment, especially when they have surplus funds, but don’t want to close the loan entirely.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617576209049-What-is-Super-Saver-EMI-And-what-are-it-s-benefits"
+    },
+    {
+        "id": 48617516224793,
+        "section_id": 48617489102361,
+        "question": "Why should I use this instead of just paying normally?",
+        "answer": "You save money on interest, reduce your loan burden faster, and may improve your credit profile all while keeping the flexibility of your existing loan.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617516224793-Why-should-I-use-this-instead-of-just-paying-normally"
+    },
+    {
+        "id": 48617562793497,
+        "section_id": 48617489102361,
+        "question": "Is this the same as foreclosing or closing my loan?",
+        "answer": "No. While choosing the Super Saver EMI option or Prepaying one or more EMIs, your loan remains active. You’re simply prepaying some EMIs to reduce your interest. Whereas in Foreclosure you pay the outstanding amount and the entire loan gets closed.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617562793497-Is-this-the-same-as-foreclosing-or-closing-my-loan"
+    },
+    {
+        "id": 48617514234777,
+        "section_id": 48617489102361,
+        "question": "Will I get a confirmation or receipt for Super Saver payments?",
+        "answer": "Yes, you will see the payment confirmation on the screen just after a successful payment. On later stage, you can also find it in the Order History under the Loan tab.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617514234777-Will-I-get-a-confirmation-or-receipt-for-Super-Saver-payments"
+    },
+    {
+        "id": 48617543058329,
+        "section_id": 48617489102361,
+        "question": "Can I still use Super Saver if I have missed EMIs?",
+        "answer": "Yes, but you need to pay pending EMIs first. Applicable options will appear in the app accordingly as per eligibility and lender’s internal policies.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617543058329-Can-I-still-use-Super-Saver-if-I-have-missed-EMIs"
+    },
+    {
+        "id": 48617524295833,
+        "section_id": 48617489102361,
+        "question": "Will my loan tenure change automatically?",
+        "answer": "Revised repayment schedule to be by reducing the loan tenure, is clearly shown in app before making prepayment under this feature.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617524295833-Will-my-loan-tenure-change-automatically"
+    },
+    {
+        "id": 48617542040089,
+        "section_id": 48617489102361,
+        "question": "Is there a minimum or maximum limit for advance payments?",
+        "answer": "Based on eligibility and lender’s internal policies, applicable options will be shown clearly in the app and you may choose out of the same.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617542040089-Is-there-a-minimum-or-maximum-limit-for-advance-payments"
+    },
+    {
+        "id": 48617509516569,
+        "section_id": 48617489102361,
+        "question": "How often can I use Super Saver EMIs?",
+        "answer": "You can use it whenever the option is shown in the app. It may appear periodically based on your loan performance and the lender’s internal policies.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617509516569-How-often-can-I-use-Super-Saver-EMIs"
+    },
+    {
+        "id": 48617475061145,
+        "section_id": 48617489102361,
+        "question": "Can I choose how many EMIs to prepay as part of Super Saver EMIs feature?",
+        "answer": "Yes, based on eligibility and lender’s internal policies, you’ll see multiple options (e.g., 1 EMI, 2 EMIs) and you can choose any option out of the options displayed in the app.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617475061145-Can-I-choose-how-many-EMIs-to-prepay-as-part-of-Super-Saver-EMIs-feature"
+    },
+    {
+        "id": 48617522043929,
+        "section_id": 48617489102361,
+        "question": "Can I foreclose the loan after using Super Saver EMIs?",
+        "answer": "Yes, you can foreclose the loan without any restrictions even after using Super Saver EMIs. The amount to be paid for foreclosure will be displayed clearly before proceeding for payment. If you choose to repay the entire outstanding amount in one go then the same shall be governed under the Foreclosure process.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617522043929-Can-I-foreclose-the-loan-after-using-Super-Saver-EMIs"
+    },
+    {
+        "id": 48617539210137,
+        "section_id": 48617489102361,
+        "question": "Is the interest saved shown upfront?",
+        "answer": "Yes, your total savings are displayed clearly before you proceed.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617539210137-Is-the-interest-saved-shown-upfront"
+    },
+    {
+        "id": 48617469482265,
+        "section_id": 48617489102361,
+        "question": "How much interest will I save with Super Saver?",
+        "answer": "The exact savings depend on how many EMIs you pay early. The app will show the ₹ amount you save before you confirm payment.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617469482265-How-much-interest-will-I-save-with-Super-Saver"
+    },
+    {
+        "id": 48617457101209,
+        "section_id": 48617489102361,
+        "question": "How does it work?",
+        "answer": "Super Saver EMIs help you reduce your interest burden by letting you prepay multiple EMIs. The more you pay early, the more you save!",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/48617457101209-How-does-it-work"
+    },
+    {
+        "id": 36498971206169,
+        "section_id": 36769742788889,
+        "question": "[DTH] I got a different plan for what I recharged for?",
+        "answer": "Unfortunately, for this issue, please reach out to your DTH service provider’s customer support team directly.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498971206169--DTH-I-got-a-different-plan-for-what-I-recharged-for"
+    },
+    {
+        "id": 36498946452633,
+        "section_id": 36769742788889,
+        "question": "[DTH] How do I know my transaction is confirmed?",
+        "answer": "Once the transaction is successful, a pop up on the app screen will appear showing Transaction Status as Success transaction. You can also find the details of the same in order history under the  RECHARGE & BILLS  tab.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498946452633--DTH-How-do-I-know-my-transaction-is-confirmed"
+    },
+    {
+        "id": 36498932613017,
+        "section_id": 36769742788889,
+        "question": "[DTH] How can I pay for a DTH recharge?",
+        "answer": "To do a DTH recharge: Tap on DTH from the home page of the True Balance app to see the operator list. Select your DTH operator and fill in your customer ID. Enter Amount or Tap on 'All Plans' & select the plan to pay the amount. Proceed to confirm & pay. Please be informed that you cannot change your DTH plan from the True Balance app, but you can only do the top up . To change/activate the new plan, you need to call your DTH operator.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498932613017--DTH-How-can-I-pay-for-a-DTH-recharge"
+    },
+    {
+        "id": 36498968573849,
+        "section_id": 36769742788889,
+        "question": "[Electricity] Why is my electricity provider not on the list?",
+        "answer": "We strive to include all electricity providers on our app, however, if your electricity provider is missing then please write to us so that we can address your concern and add them in our list at the earliest, if possible.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498968573849--Electricity-Why-is-my-electricity-provider-not-on-the-list"
+    },
+    {
+        "id": 36498967776025,
+        "section_id": 36769742788889,
+        "question": "[Electricity] The bill payment was successful, but it shows unpaid by the provider?",
+        "answer": "Sometimes there is a slight delay in updating the status. It may take up to 2 working days for status to be updated by the electricity provider . If the issue still persists, feel free to reach us for further assistance.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498967776025--Electricity-The-bill-payment-was-successful-but-it-shows-unpaid-by-the-provider"
+    },
+    {
+        "id": 36498943954585,
+        "section_id": 36769742788889,
+        "question": "[Electricity] How do I know my bill is paid?",
+        "answer": "Once the payment is successful, a pop up will appear of a successful transaction and you can also find the details of the same in order history in the RECHARGE & BILLS  tab.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498943954585--Electricity-How-do-I-know-my-bill-is-paid"
+    },
+    {
+        "id": 36498952816409,
+        "section_id": 36769742788889,
+        "question": "[Electricity] Where do I find my Account/ Consumer number?",
+        "answer": "To find the Account/Consumer number please check the bill sent to you by the service provider.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498952816409--Electricity-Where-do-I-find-my-Account-Consumer-number"
+    },
+    {
+        "id": 36498942681497,
+        "section_id": 36769742788889,
+        "question": "[Electricity] How can I pay my Electricity bill?",
+        "answer": "To make Electricity bill payment: Tap on Electricity icon to see the operator list. Select your operator and fill in your Account ID/Consumer Number/ CA Number as available in your bill. Enter the correct bill payment amount/ verify the auto populated amount. Proceed to confirm & pay. Please be informed that partial bill payment is not allowed.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498942681497--Electricity-How-can-I-pay-my-Electricity-bill"
+    },
+    {
+        "id": 36498921250969,
+        "section_id": 36769742788889,
+        "question": "[Gas] What if I make a payment for the wrong amount?",
+        "answer": "Your transaction may fail, and the amount will be credited back to your source account. To avoid this, please ensure that you enter the exact amount  for your bill payment. In case you are not sure, verify the amount from your bill or you can also contact your gas provider.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498921250969--Gas-What-if-I-make-a-payment-for-the-wrong-amount"
+    },
+    {
+        "id": 36498913610521,
+        "section_id": 36769742788889,
+        "question": "[Gas] Why is my Gas provider not on the list?",
+        "answer": "We strive to include all Gas providers on our app, however, if your gas provider is missing then please write to us so that we can address your concern and add them in our list at the earliest, if possible.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498913610521--Gas-Why-is-my-Gas-provider-not-on-the-list"
+    },
+    {
+        "id": 36498926556953,
+        "section_id": 36769742788889,
+        "question": "[Gas] The bill payment was successful, but it shows unpaid by the provider?",
+        "answer": "Sometimes there is a slight delay in updating the status. The bill is paid on the same day. However, it may take up to 2 working days for status   by gas provider. If the issue still persists, feel free to reach us for further assistance.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498926556953--Gas-The-bill-payment-was-successful-but-it-shows-unpaid-by-the-provider"
+    },
+    {
+        "id": 36498906314265,
+        "section_id": 36769742788889,
+        "question": "[Gas] How do I know my bill is paid?",
+        "answer": "Once the payment is successful, a pop up will appear of a successful transaction and you can find the details of the same in order history in the RECHARGE & BILLS tab.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498906314265--Gas-How-do-I-know-my-bill-is-paid"
+    },
+    {
+        "id": 36498891222937,
+        "section_id": 36769742788889,
+        "question": "[Gas] Where do I find my Account/ Consumer number?",
+        "answer": "To find the Account Number/Consumer number / CRN Number as available in your bill please check the bill sent to you by the service provider.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498891222937--Gas-Where-do-I-find-my-Account-Consumer-number"
+    },
+    {
+        "id": 36498904605081,
+        "section_id": 36769742788889,
+        "question": "[Gas] How can I pay the bill for my Gas connection?",
+        "answer": "To make Gas bill payment: Tap on the Gas Cylinder/Piped Gas icon to see the operator list. Select your operator and fill in your Account Number/Consumer number / CRN Number as available in your bill. Enter the correct bill payment amount/ verify the auto populated amount. Proceed to confirm & pay.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498904605081--Gas-How-can-I-pay-the-bill-for-my-Gas-connection"
+    },
+    {
+        "id": 36498881470873,
+        "section_id": 36769742788889,
+        "question": "My recharge is showing success but didn't get balance.",
+        "answer": "When the \"Recharge Success\" message is displayed on the app, check your SMS inbox for a confirmation message from the operator. If the problem still persists, please reach your telecom operator and quote Operator Id. You can  get the Operator Id from the app by following the below steps: 1. Tap on Order History 2. Click on the transaction for which information is required 3. Find the operator Id on this page. If you do not receive an SMS or operator ID is missing in the Order History, please contact us at cs@balancehero.com for assistance.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498881470873-My-recharge-is-showing-success-but-didn-t-get-balance"
+    },
+    {
+        "id": 36498880930713,
+        "section_id": 36769742788889,
+        "question": "I couldn’t get the refund and why does my recharge keep getting 'Failed'?",
+        "answer": "There could be several reasons like below because of which  your recharge may have failed. We will provide a refund when a recharge is unsuccessful. - Incorrect payment information - Insufficient funds - Technical issues with the payment gateway - Account restrictions or limitations In case of a refund to be processed by our payment gateway partner, it may take up to 7-10 business days to process the refund to your source account (Bank/Credit Card Account), whereas recharge done using free point/ Wallet Money/ Gift Card  will be refunded instantly.  If you don't get a refund even after completion of 7 days, please contact our customer support at cs@balancehero.com.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498880930713-I-couldn-t-get-the-refund-and-why-does-my-recharge-keep-getting-Failed"
+    },
+    {
+        "id": 36498824347161,
+        "section_id": 36498828090521,
+        "question": "What is the use of a True Balance Gift Card?",
+        "answer": "True Balance  Gift card is a prepaid virtual card that contains a specific amount of money available to use for   services  available in the app like Recharges, Bill Payments . True Balance Gift Card can be used for: If you don't have a bank account to add money into the wallet If you have spent full wallet limit To gift to your friends/family Gift Cards, once purchased, cannot be returned or refunded. Please be informed that Gift Card balances cannot be transferred. Additionally, you cannot partially redeem the Gift Card.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498824347161-What-is-the-use-of-a-True-Balance-Gift-Card"
+    },
+    {
+        "id": 36498760493849,
+        "section_id": 36498753572121,
+        "question": "What is a True Balance Wallet?",
+        "answer": "True Balance Wallet is a prepaid mobile wallet application powered by Balancehero  India Pvt. Ltd. It offers various features to facilitate your financial transactions, including below: Prepaid Recharges and Bill Payments: You can recharge your prepaid mobile phone as well as mak bill payments directly from the True Balance Wallet app. Add Money: You can add money to your True Balance Wallet, which can be used for various services within the app. Send Money to another True Balance Wallet: You can transfer money from your Wallet  to another  True Balance Wallet. Transfer Money to Bank: You can transfer money from your True Balance Wallet to your linked bank account. True Balance Wallet provides a convenient and secure way to manage your mobile recharges and financial transactions.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498760493849-What-is-a-True-Balance-Wallet"
+    },
+    {
+        "id": 36498681695385,
+        "section_id": 36498680355225,
+        "question": "How do I use True Balance?",
+        "answer": "True Balance is a one-stop destination for all financial services. From short term loans to online bill payments. True Balance is here to make your life easier with smart financial solutions.  Here's how you can use it: Take Loans according to your needs with No Paperwork, No Bank Visits, Quick Approval and Fast Disbursal. You can choose from different products like Refer & Earn (Loan), Prepaid Mobile and DTH Recharges, Postpaid bill payments like,, Electricity, Gas Cylinder, Broadband, Piped Gas, Water You can also buy a Gift Card. Transfer Money from True Balance to other True Balance Wallet You can transfer money from True Balance wallet to your Bank account Earn Cashback on recharges & payments",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498681695385-How-do-I-use-True-Balance"
+    },
+    {
+        "id": 36498589356825,
+        "section_id": 36498633385241,
+        "question": "What is e-NACH?",
+        "answer": "e-NACH stands for electronic National Automated Clearing House which utilizes the services of National Payments Corporation of India (NPCI) It's a revised mode of ECS with a way to automate and handle your loan repayments with your bank account. Let's say, if you are registering an e-NACH mandate for your Cash Loan, then all your Loan EMI payments will be scheduled for auto payment through your bank account on a fixed date instead of manually keeping track and making individual payments. Benefits of e-NACH Timely payment of dues without any fear of missing the repayment date. Repayment directly submitted to the lender without any delay and with lesser chances of failure of transaction Creation of an authenticated mandate by the customer himself through electronic channels Easy and follow less registration process",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498589356825-What-is-e-NACH"
+    },
+    {
+        "id": 36498596221721,
+        "section_id": 36498595145753,
+        "question": "How to cancel a loan once disbursed?",
+        "answer": "If your loan has been disbursed within the cooling-off period, you have the option to exit the loan by paying only the principal amount along with proportionate APR (if applicable), without any penalty. - For TC Loan, the cooling-off period is 1 day from the date of disbursement (D+1). For example, if a loan is disbursed on 18th May 2024: - For TC Loan, it can be cancelled till 19th May 2024. To opt for cancellation, please write to us at cs@truecredits.in",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498596221721-How-to-cancel-a-loan-once-disbursed"
+    },
+    {
+        "id": 36498416052761,
+        "section_id": 36498432378521,
+        "question": "What types of loans are available?",
+        "answer": "True Balance facilitates various types of loans through RBI authorized NBFCs (lenders) to meet your financial needs. Applying for a loan is quite easy & quick on the True Balance App. Once you have downloaded the True Balance app, you need to register with your details, follow the KYC process  and apply for the amount you wish to take loan for, followed by answering a few simple questions about yourself. Please visit https://www.truebalance.io/products for more details on the type of loans available.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498416052761-What-types-of-loans-are-available"
+    },
+    {
+        "id": 36498369486489,
+        "section_id": 36498392204953,
+        "question": "Where can I find all the charges to use wallet services available on True Balance?",
+        "answer": "You can please refer to our website www.truebalance.io or alternative you can directly visit on this link https://www.truebalance.io/schedule-charges",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498369486489-Where-can-I-find-all-the-charges-to-use-wallet-services-available-on-True-Balance"
+    },
+    {
+        "id": 36483904223897,
+        "section_id": 36483805959577,
+        "question": "What is a Credit Bureau Report?",
+        "answer": "A credit bureau report is a document that provides detailed information about your credit activity and current financial status, including your loan repayment history and the status of your credit accounts.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36483904223897-What-is-a-Credit-Bureau-Report"
+    },
+    {
+        "id": 53245226643097,
+        "section_id": 53183550647577,
+        "question": "Will I get app updates regularly on iOS?",
+        "answer": "Yes. We will release regular updates to add new features, fix issues, and enhance the user experience.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53245226643097-Will-I-get-app-updates-regularly-on-iOS"
+    },
+    {
+        "id": 36498830774425,
+        "section_id": 36498828090521,
+        "question": "How can I buy a Gift Card?",
+        "answer": "To buy a Gift Card: Select the Gift Card options with various amounts from the Home page of the True Balance app you wish to buy. You can also manually enter the amount. Enter the required details. You can send it to yourself or a friend. Proceed to Pay",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498830774425-How-can-I-buy-a-Gift-Card"
+    },
+    {
+        "id": 36498813487385,
+        "section_id": 36498753572121,
+        "question": "Facing an issue with KYC?",
+        "answer": "Possible reason could be - 1. If you have completed KYC and then closed your account, you will not be able to update the KYC with the same PAN number until 120 days have passed. Please try again after 120 days from your re-registration with us, and you will be able to proceed. 2. A case where the PAN or Aadhaar details have already been entered in a different account. Aadhaar & PAN for KYC can only be associated with one account of True Balance. 3. A case where the phone number has already been used in a different True Balance account. One phone number for KYC can be associated with only one account of True Balance. 4. If the name on Aadhaar  doesn't match with the name on the PAN. 5. If the Aadhaar and PAN are not linked. 6.If you are entering incorrect details of either PAN or Aadhaar. 7. If the phone number that you are entering is not associated with the one registered with your Aadhaar.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498813487385-Facing-an-issue-with-KYC"
+    },
+    {
+        "id": 36498685766041,
+        "section_id": 36498680355225,
+        "question": "What should I do if I forgot my password?",
+        "answer": "If you forgot your password, don't worry. Follow these steps to generate a new password: 1) Click “Forgot Password?” 2) Reverify yourMobile Number 3) Enter an OTP received on your registered mobile number 4)   Set a new password.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498685766041-What-should-I-do-if-I-forgot-my-password"
+    },
+    {
+        "id": 36498649795993,
+        "section_id": 36498633385241,
+        "question": "What is the cap on the e-NACH mandate amount?",
+        "answer": "The cap on the e-NACH mandate amount, for the mandates registered on True Balance application, currently is Rs.1.5 lakhs which is subject to change depending upon other internal measures.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498649795993-What-is-the-cap-on-the-e-NACH-mandate-amount"
+    },
+    {
+        "id": 36498616659737,
+        "section_id": 36498595145753,
+        "question": "What if the cooling off period has expired and still, I want to cancel my loan?",
+        "answer": "This provision of loan cancellation allows customers to cancel the loan within the defined cooling-off period from the date of disbursement: 1 day (D+1) for TC Loan However, if you want to cancel the loan after this period, it will not be possible.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498616659737-What-if-the-cooling-off-period-has-expired-and-still-I-want-to-cancel-my-loan"
+    },
+    {
+        "id": 36498487624089,
+        "section_id": 36498432378521,
+        "question": "How to apply for a loan?",
+        "answer": "Applying for a loan is quite easy & quick on the True Balance App. Once you have downloaded the True Balance app, you need to register and apply for the amount you wish to take loan for, answer a few simple questions about yourself. Please follow the below-mentioned steps-: Download the True Balance App from Google Play Store. Register with your details by creating an account or log in if you already have one. Follow the KYC process by providing PAN and other necessary documents. Apply for a Loan by selecting the loan amount and answer a few simple questions about yourself.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498487624089-How-to-apply-for-a-loan"
+    },
+    {
+        "id": 36498397740569,
+        "section_id": 36498392204953,
+        "question": "Can the charges mentioned on the website be changed?",
+        "answer": "Yes, all the charges are subject to change without prior notice to you. Please visit our website www.truebalance.io to find updated charges.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498397740569-Can-the-charges-mentioned-on-the-website-be-changed"
+    },
+    {
+        "id": 36483948522137,
+        "section_id": 36483805959577,
+        "question": "What do you mean by credit score?",
+        "answer": "Your credit score is a number that represents your creditworthiness. It is based on previous loans that you might have taken, your credit card usage patterns, as well as your promptness in paying back any loans/credit card bills on time. During the process of applying for a loan, you will need to allow us to pull your credit report to assess your overall creditworthiness. This report will be kept private. It will not affect your credit score.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36483948522137-What-do-you-mean-by-credit-score"
+    },
+    {
+        "id": 53245270531737,
+        "section_id": 53183550647577,
+        "question": "Are loan approvals faster on iOS?",
+        "answer": "Loan approval speed remains the same across all platforms and depends on eligibility checks and document verification.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53245270531737-Are-loan-approvals-faster-on-iOS"
+    },
+    {
+        "id": 36498848605081,
+        "section_id": 36498828090521,
+        "question": "Can I transfer the Gift Card Balance?",
+        "answer": "Please be informed that the Gift Card balance cannot be transferred.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498848605081-Can-I-transfer-the-Gift-Card-Balance"
+    },
+    {
+        "id": 36498821005593,
+        "section_id": 36498753572121,
+        "question": "I forgot my MPIN, what should I do?",
+        "answer": "You can reset your MPIN by re-verifying your Aadhar no, DOB & Email Id. Enter one of them and reset the same.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498821005593-I-forgot-my-MPIN-what-should-I-do"
+    },
+    {
+        "id": 36498710297625,
+        "section_id": 36498680355225,
+        "question": "Why is my account blocked?",
+        "answer": "Your account may be blocked due to various reasons listed below: Irregular, fraudulent, or disputed transactions or activities. Registering multiple accounts from the same device, which we consider as abnormal activity. Using unethical or illegal methods to refer others to the True Balance app. For more details, please visit: https://www.truebalance.io/terms-of-service",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498710297625-Why-is-my-account-blocked"
+    },
+    {
+        "id": 36498657586073,
+        "section_id": 36498633385241,
+        "question": "Are there any e-NACH bounce charges charged by lenders?",
+        "answer": "No, e-NACH bounce charges are being charged by lenders  but in case loan due amount is not paid on the due date the penalty and interest for the delayed period may be imposed by the lenders to the customers.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498657586073-Are-there-any-e-NACH-bounce-charges-charged-by-lenders"
+    },
+    {
+        "id": 36498586433177,
+        "section_id": 36498595145753,
+        "question": "Will canceling my loan within cooling off affect my bureau score?",
+        "answer": "No, canceling your loan within the cooling-off period will not affect your bureau score.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498586433177-Will-canceling-my-loan-within-cooling-off-affect-my-bureau-score"
+    },
+    {
+        "id": 36498591717529,
+        "section_id": 36498432378521,
+        "question": "Why is my loan getting rejected?",
+        "answer": "Loan approvals are subject to the fulfillment of eligibility criteria set by the lending entity, including factors such as timely repayment history, financial obligations, and other considerations. Please note that we have an internal underwriting mechanism through which we determine the eligibility of the loan.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498591717529-Why-is-my-loan-getting-rejected"
+    },
+    {
+        "id": 36498393652889,
+        "section_id": 36498392204953,
+        "question": "How can I ask about charges if I have questions?",
+        "answer": "You can contact us via email at cs@balancehero.com or reach us directly at (0120)-4001028 for any queries regarding the charges.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498393652889-How-can-I-ask-about-charges-if-I-have-questions"
+    },
+    {
+        "id": 36484186294169,
+        "section_id": 36483805959577,
+        "question": "How does my credit score get affected by this loan?",
+        "answer": "Positive impact: - Consistent and timely repayment of loan EMIs can improve your credit score over time. - A good repayment history demonstrates creditworthiness, leading to a stronger credit score. Negative Impact: Your credit score gets affected only if you’re not able to pay back the loan EMIs on time or if you miss payments altogether.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36484186294169-How-does-my-credit-score-get-affected-by-this-loan"
+    },
+    {
+        "id": 53246582085145,
+        "section_id": 53183550647577,
+        "question": "How can I contact support from the iOS app?",
+        "answer": "Navigate to the Help/Support section in the app to raise any concern. Our team will be happy to assist you.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53246582085145-How-can-I-contact-support-from-the-iOS-app"
+    },
+    {
+        "id": 36498878832153,
+        "section_id": 36498828090521,
+        "question": "Can I resend a Gift Card?",
+        "answer": "Yes. To resend Gift Card, please follow below steps: Go to your Gift Card purchase order history Tap Resend button at the bottom of the page You will see two options here either to send to the same number or the different number Select the desired option and tap on the resend button.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498878832153-Can-I-resend-a-Gift-Card"
+    },
+    {
+        "id": 36498747548825,
+        "section_id": 36498753572121,
+        "question": "How long are the free points valid?",
+        "answer": "Free points are typically valid for 1 year. We strongly recommend you to accumulate free points and use them for services available on the app, as permitted, within 1 year from the date of free points credited in your account.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498747548825-How-long-are-the-free-points-valid"
+    },
+    {
+        "id": 36498687047961,
+        "section_id": 36498680355225,
+        "question": "I'm seeing an error message saying, \"Something Went Wrong.\" What should I do?",
+        "answer": "There might be several reasons for this error: 1. If you deregistered before and re-registered with True Balance to apply for a loan, you may encounter the \"No Internet Connection\" page because you couldn't complete the TC customer registration. 2. If there are any invalid characters in your name, address, or pincode, you may not be able to complete the registration step. 3. If you haven't had any activity in True Balance for over a year, your account status changes to DORMANT as per applicable regulations. You should perform a re-KYC to activate your True Balance account again. For more details, please feel free to write us back.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498687047961-I-m-seeing-an-error-message-saying-Something-Went-Wrong-What-should-I-do"
+    },
+    {
+        "id": 36498625868569,
+        "section_id": 36498633385241,
+        "question": "How will I come to know whether the mandate has been accepted by the sponsor bank?",
+        "answer": "After successful authentication of the mandate, you will receive confirmation of success or failure of the mandate acceptance. The corresponding message shall be displayed on the True Balance application.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498625868569-How-will-I-come-to-know-whether-the-mandate-has-been-accepted-by-the-sponsor-bank"
+    },
+    {
+        "id": 36498608038041,
+        "section_id": 36498595145753,
+        "question": "Do I incur any costs if I cancel a loan during the cooling off period?",
+        "answer": "No, you do not incur any costs if you cancel a loan during the cooling off period but you may be asked to pay a proportionate APR which also includes interest for the period you had loan amount with you. For updated details, please refer to the loan documents like Key Fact Sheet (KFS), Loan Sanction Letter, Loan Disbursal Letter etc. shared with you by the respective lender.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498608038041-Do-I-incur-any-costs-if-I-cancel-a-loan-during-the-cooling-off-period"
+    },
+    {
+        "id": 36498496295577,
+        "section_id": 36498432378521,
+        "question": "Can I take multiple loans?",
+        "answer": "At True Balance, we want to ensure our customers manage their finances responsibly. Therefore we have a simple rule that at any point of time, a customer can avail only 1 loan. Once the repayment has been done, you can opt for a subsequent loan.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498496295577-Can-I-take-multiple-loans"
+    },
+    {
+        "id": 36498259086617,
+        "section_id": 36483805959577,
+        "question": "Will my credit score be affected if I get rejected?",
+        "answer": "No, your credit score will not be affected if your loan application is rejected. But if you have had several loan enquiries with multiple lenders in a short span of time, it may affect your credit score. However this can only temporarily lower your credit score, as it may indicate to lenders that you are taking on too much debt or experiencing financial difficulties.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498259086617-Will-my-credit-score-be-affected-if-I-get-rejected"
+    },
+    {
+        "id": 36498884551833,
+        "section_id": 36498828090521,
+        "question": "How to redeem a Gift Card?",
+        "answer": "To add a gift card to your account, you first need to redeem the Gift Card. Please follow the steps below to redeem: To Redeem: Go to your mobile message box and find the Gift Card SMS. Tap the Gift Card link in the SMS via True Balance app. Tap Redeem button You're done! Your Gift Card will be added to your account, and you can use it to make a recharges/bill payments. OR 1. Tap 'Gift card' on the main page of the app 2. Tap 'Redeem' on the top right corner 3. Enter 16 digit serial number 4. Tap the Redeem button to redeem your Gift Card You're done! You can now Enjoy your Gift Card Benefits T&C apply",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498884551833-How-to-redeem-a-Gift-Card"
+    },
+    {
+        "id": 36498771050649,
+        "section_id": 36498753572121,
+        "question": "What will happen to my money if I choose to delete/close my account?",
+        "answer": "Your money will be transferred to your bank account if the delete/close account request is accepted after you verify your details with required documents . If you have no wallet/ gift card balance/ loan outstanding, your account will be deleted right away.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498771050649-What-will-happen-to-my-money-if-I-choose-to-delete-close-my-account"
+    },
+    {
+        "id": 36498708348441,
+        "section_id": 36498680355225,
+        "question": "Why am I not receiving the OTP for registration and what should I do?",
+        "answer": "SMS-based One Time Password (OTP) is a form of two-factor authentication. If you use online banking, you might be familiar with receiving OTPs via SMS from your bank. In our system, you need to generate an OTP to complete the registration process. If you have trouble receiving your OTP, please tap the “Resend OTP” button at the bottom of the registration page. If you are still having trouble receiving your OTP, it could be due to a network issue. Please wait a few minutes and try again. If the issue persists, please report it to us, and we will look into the matter.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498708348441-Why-am-I-not-receiving-the-OTP-for-registration-and-what-should-I-do"
+    },
+    {
+        "id": 36498626709529,
+        "section_id": 36498633385241,
+        "question": "When can the lender initiate the e-NACH to debit the customer account?",
+        "answer": "Lenders shall initiate the debit transaction to the customer account as per the loan repayment schedule.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498626709529-When-can-the-lender-initiate-the-e-NACH-to-debit-the-customer-account"
+    },
+    {
+        "id": 36498600433945,
+        "section_id": 36498432378521,
+        "question": "Who are your Lending Partners?",
+        "answer": "Our Lending Partners are as below. For updated list, please visit https://www.truebalance.io/partner Grow Money Capital Private Limited (formerly known as Eclear Leasing & Finance Private Limited, in association with True Credits Private Limited) InCred Financial Services Limited (formerly known as KKR India Financial Services Limited, in association with True Credits Private Limited) Vivriti Capital Limited (formerly known as Vivriti Capital Private Limited) Northern ARC Oxyzo (Oxyzo Financials Services Pvt. Ltd.)",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498600433945-Who-are-your-Lending-Partners"
+    },
+    {
+        "id": 36498269901593,
+        "section_id": 36483805959577,
+        "question": "Will there be a credit report enquiry when I apply for a loan?",
+        "answer": "Yes, there will be a credit report enquiry made whenever you apply for a loan. This credit report will reflect enquiry only after you submit the loan application.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498269901593-Will-there-be-a-credit-report-enquiry-when-I-apply-for-a-loan"
+    },
+    {
+        "id": 53246639820953,
+        "section_id": 53183550647577,
+        "question": "How can I submit my bank statement on iOS?",
+        "answer": "You can submit your bank statement using any of the following methods: Via OTP: Select your salary or primary bank account registered with your XXXX mobile number and upload the statement using OTP verification. Via Net Banking: Choose the Net Banking option and proceed by logging in to your bank account securely. Upload PDF Manually: Download the latest three months’ bank statement in PDF format from your bank’s website or Net Banking portal, then upload it directly to complete the process.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53246639820953-How-can-I-submit-my-bank-statement-on-iOS"
+    },
+    {
+        "id": 36498892661145,
+        "section_id": 36498828090521,
+        "question": "Can I redeem my True Balance Gift Card in cash?",
+        "answer": "No, you cannot redeem the True Balance Gift Card for cash.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498892661145-Can-I-redeem-my-True-Balance-Gift-Card-in-cash"
+    },
+    {
+        "id": 36498776031897,
+        "section_id": 36498753572121,
+        "question": "Why I am not able to transfer money to the bank from a Full KYC PPI?",
+        "answer": "You can transfer up to Rs 1,00,000 to the beneficiary if you have already added them and only up to Rs 10,000 to a non-registered beneficiary.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498776031897-Why-I-am-not-able-to-transfer-money-to-the-bank-from-a-Full-KYC-PPI"
+    },
+    {
+        "id": 36498749690649,
+        "section_id": 36498680355225,
+        "question": "Is True Balance available for iOS devices? Does it support dual SIMs?",
+        "answer": "True Balance is compatible with Android phones of version 5.0 and above and supports both single and dual SIMs prepaid or postpaid SIMs. Unfortunately, True Balance does not support iOS or Windows phones at this time. If you are using an Android device and still encountering issues, please ensure that your device meets the minimum requirements for the True Balance app.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498749690649-Is-True-Balance-available-for-iOS-devices-Does-it-support-dual-SIMs"
+    },
+    {
+        "id": 36498684142233,
+        "section_id": 36498633385241,
+        "question": "Can I request True Credits to execute the e-NACH on a specific date if I failed to repay on the due date?",
+        "answer": "No, in that case the customer must manually repay that month’s EMI through our mobile application. The eNach shall start debiting EMIs from the next month onward.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498684142233-Can-I-request-True-Credits-to-execute-the-e-NACH-on-a-specific-date-if-I-failed-to-repay-on-the-due-date"
+    },
+    {
+        "id": 36498559453721,
+        "section_id": 36498432378521,
+        "question": "Why is my loan showing as disbursement pending?",
+        "answer": "Sometimes it takes time till 24-48 hours for disbursement, as it may be pending from the bank's end or because of other routine procedures.  If there is anything else or status persists beyond 48 hours, please feel free to reach us.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498559453721-Why-is-my-loan-showing-as-disbursement-pending"
+    },
+    {
+        "id": 36498347177497,
+        "section_id": 36483805959577,
+        "question": "How can I check the status of my credit report?",
+        "answer": "We advise our customers to check their credit report directly from the official website of the credit bureau  (TransUnion CIBIL, Experian, Equifax, and CRIF) instead of using third party websites that usually offer free credit reports. The official website of the credit bureau provides the most up-to-date and accurate information.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498347177497-How-can-I-check-the-status-of-my-credit-report"
+    },
+    {
+        "id": 55954085612185,
+        "section_id": 36498633385241,
+        "question": "How can I cancel or modify an e-mandate?",
+        "answer": "You can check all the e-mandates you have registered by logging in to your bank’s internet banking or mobile banking app. From the list of active mandates, you can choose to either modify or cancel a mandate. If you want to modify it, you can update details such as the debit amount or the scheduled debit date and confirm the change. If you wish to cancel it, you will need to submit an e-mandate cancellation request either to your bank or the merchant. Please ensure that the cancellation request is submitted at least three days before the next scheduled debit date. Depending on your bank, you may be able to place the request through their website, mobile app, or by contacting customer support. An OTP verification may be required to complete the request.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/55954085612185-How-can-I-cancel-or-modify-an-e-mandate"
+    },
+    {
+        "id": 53246650934041,
+        "section_id": 53183550647577,
+        "question": "What loan tenures are available on iOS?",
+        "answer": "On iOS, Cash Loans are available for 6-month and 12-month tenures. (Please note: Level Up Loan product is not available at the moment.)",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53246650934041-What-loan-tenures-are-available-on-iOS"
+    },
+    {
+        "id": 36498816101785,
+        "section_id": 36498828090521,
+        "question": "Is there any limit of Gift Card purchases allowed in a single day?",
+        "answer": "You can purchase 200 Gift Cards in a month. Also, a single time purchase limit of Gift Card is Minimum Rs 10 and Maximum Rs 10,000.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498816101785-Is-there-any-limit-of-Gift-Card-purchases-allowed-in-a-single-day"
+    },
+    {
+        "id": 36498760983193,
+        "section_id": 36498753572121,
+        "question": "Is there any limit to adding beneficiary?",
+        "answer": "Yes, there is a limit of adding a beneficiary. Maximum number of Wallet beneficiaries- 10 Maximum number of bank beneficiaries- 10",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498760983193-Is-there-any-limit-to-adding-beneficiary"
+    },
+    {
+        "id": 36498722789145,
+        "section_id": 36498680355225,
+        "question": "How to log out?",
+        "answer": "To logout from the True Balance application, please follow these steps: Click on \"More\" available on home page of the app. Tap on your name for 'My Info' Click on \"Logout\" If you need further assistance, feel free to reach out.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498722789145-How-to-log-out"
+    },
+    {
+        "id": 36498549085081,
+        "section_id": 36498432378521,
+        "question": "How to download my NOC/Sanction Letter/Agreement Letter?",
+        "answer": "You can download the NOC/Sanction Letter/Agreement Letter in PDF format by following the steps below: 1.Tap on \"MORE\": This is located at the bottom right of the app screen. 2. Tap on \"Order History\": Then click on the specific loan. 3. Select the Loan: Tap on the loan for which the NOC/Sanction Letter/Agreement Letter is required. 4. Download the Document: Tap on \"Download No Due Certificate\"/Sanction Letter/Agreement Letter to download the document. Note: NOC for TC, ECLEAR & OXYZO can be downloaded from our app. For all other lending partner loans, please reach out to us at cs@balancehero.com .",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498549085081-How-to-download-my-NOC-Sanction-Letter-Agreement-Letter"
+    },
+    {
+        "id": 36498309019161,
+        "section_id": 36483805959577,
+        "question": "What shall I do, if I find some inaccuracy in my Bureau report?",
+        "answer": "We encourage you to check your bureau reports status directly from the website of the credit bureau instead of any third party websites providing this for free.  Their reports are generally not real-time updated. Further, credit bureau reports are based on the data provided by member institutions and hence any correction in the report should be confirmed by the respective financial member institution.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498309019161-What-shall-I-do-if-I-find-some-inaccuracy-in-my-Bureau-report"
+    },
+    {
+        "id": 53246653885721,
+        "section_id": 53183550647577,
+        "question": "Which auto-debit options are supported on iOS?",
+        "answer": "Both UPI Autopay and eNACH options are supported for a smooth repayment setup.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53246653885721-Which-auto-debit-options-are-supported-on-iOS"
+    },
+    {
+        "id": 36498864719897,
+        "section_id": 36498828090521,
+        "question": "What will happen to my Gift Card balance if it  expires?",
+        "answer": "The Gift Card balance will lapse if your Gift card Expires.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498864719897-What-will-happen-to-my-Gift-Card-balance-if-it-expires"
+    },
+    {
+        "id": 36498834977433,
+        "section_id": 36498753572121,
+        "question": "What happens if my Money Transfer fails?",
+        "answer": "If your Money Transfer fails, your Wallet Money will be immediately credited back to your Wallet,including convenience fee .",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498834977433-What-happens-if-my-Money-Transfer-fails"
+    },
+    {
+        "id": 36498742451225,
+        "section_id": 36498680355225,
+        "question": "How to turn on/off Notification bar?",
+        "answer": "We show notifications in the app with the view to keep our users appraised on new developments and offers around our product. This is a basic feature that most mobile applications have. However, this feature can be switched off in the mobile application by the users themselves by following the below steps. 1. Click on More ‘≡’ 2. Tap on 'Settings' 3. Tap on 'Push Notifications' Bar -> deselect the option/s and click on 'Done' And this resolves your concern!",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498742451225-How-to-turn-on-off-Notification-bar"
+    },
+    {
+        "id": 36498669523225,
+        "section_id": 36498633385241,
+        "question": "Once my loan is closed, do I need to request True Credits to deregister the e-NACH?",
+        "answer": "No, there is no need for deregistration of e-NACH. When the loan is closed, e-NACH will be disabled on your bank account automatically. And in case you take a new loan from True Credits in future with the same bank account details, then the same e-NACH details will be enabled in your bank account to provide you the convenience of auto Loan EMI repayments.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498669523225-Once-my-loan-is-closed-do-I-need-to-request-True-Credits-to-deregister-the-e-NACH"
+    },
+    {
+        "id": 36498516818585,
+        "section_id": 36498432378521,
+        "question": "How can I repay my loan?",
+        "answer": "You can make the loan repayment through our app. Simply follow below steps: Tap on \"Repay Now\"prominently displayed on your True Balance app dashboard. Select a Payment Method: Choose one of the available options such as UPI, Net Banking, or Debit Card. Confirm Payment: Follow the on-screen instructions to complete the repayment process.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498516818585-How-can-I-repay-my-loan"
+    },
+    {
+        "id": 36498348602521,
+        "section_id": 36483805959577,
+        "question": "How long does it typically take for a customer's payment status to be updated in a credit bureau report after making a payment?",
+        "answer": "The customer’s payment information is sent to the bureau once every month as per current practice. It generally takes 30-45 working days to update this information. In case of any discrepancies, please feel free to write to us at cs@truecredits.in .",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498348602521-How-long-does-it-typically-take-for-a-customer-s-payment-status-to-be-updated-in-a-credit-bureau-report-after-making-a-payment"
+    },
+    {
+        "id": 53246700487705,
+        "section_id": 53183550647577,
+        "question": "Can I repay my loan from both iOS and Android?",
+        "answer": "Yes! We support multi-platform repayment for all users. You can repay your loan from either iOS or Android, regardless of where the loan was taken.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53246700487705-Can-I-repay-my-loan-from-both-iOS-and-Android"
+    },
+    {
+        "id": 36498855287577,
+        "section_id": 36498828090521,
+        "question": "How to use Gift Cards for Recharges and Bill Payments?",
+        "answer": "At the time Recharge or Bill payment select 'Gift Card' as your payment method and the amount will be deducted from your Gift Card.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498855287577-How-to-use-Gift-Cards-for-Recharges-and-Bill-Payments"
+    },
+    {
+        "id": 36498798561177,
+        "section_id": 36498753572121,
+        "question": "When will my Money Transfer completed?",
+        "answer": "Your Money Transfer completion may take 24-72 hours.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498798561177-When-will-my-Money-Transfer-completed"
+    },
+    {
+        "id": 36498682701849,
+        "section_id": 36498633385241,
+        "question": "Does e-NACH Auto-Debit work on all days?",
+        "answer": "Yes, e-NACH works on all days.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498682701849-Does-e-NACH-Auto-Debit-work-on-all-days"
+    },
+    {
+        "id": 36498486513305,
+        "section_id": 36498432378521,
+        "question": "How is loan eligibility calculated?",
+        "answer": "Loan approvals are subject to the fulfillment of eligibility criteria set by the lending entity. Eligibility is calculated based on your timely repayment history, existing financial obligations, and some other factors. By maintaining a timely repayment of your current loan, you may  unlock: Higher loan amounts: Increased borrowing capacity Longer Loan Tenure: Flexible repayment terms. Our Internal underwriting mechanism expertly assesses your eligibility to determine the ideal loan amount and tenure tailored to your financial profile.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498486513305-How-is-loan-eligibility-calculated"
+    },
+    {
+        "id": 36498281181465,
+        "section_id": 36483805959577,
+        "question": "How are loan repayments and closures reported to all four credit bureaus TransUnion CIBIL, Experian, Equifax, and CRIF in India?",
+        "answer": "We have an automated Credit Information Company (CIC) reporting process in place to ensure seamless updates to your credit report. Once a repayment is made against a loan or when a loan is closed, it is automatically reported to all four CICs (credit bureaus) at periodic intervals according to their prescribed schedule.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498281181465-How-are-loan-repayments-and-closures-reported-to-all-four-credit-bureaus-TransUnion-CIBIL-Experian-Equifax-and-CRIF-in-India"
+    },
+    {
+        "id": 53246815266201,
+        "section_id": 53183550647577,
+        "question": "Some features are missing on iOS. When will they be available?",
+        "answer": "Some features are currently not visible on iOS because we are gradually rolling out enhancements in phases. Our team is actively working to bring a complete and seamless experience to iOS as well.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/53246815266201-Some-features-are-missing-on-iOS-When-will-they-be-available"
+    },
+    {
+        "id": 36498841794201,
+        "section_id": 36498828090521,
+        "question": "What is the validity of the Gift Card?",
+        "answer": "The validity of the Gift card serial number (if not redeemed) will expire in 1 year from the date of purchase. However, once the gift card is redeemed, the card will expire in 12 months from the last use date of the app.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498841794201-What-is-the-validity-of-the-Gift-Card"
+    },
+    {
+        "id": 36498781931545,
+        "section_id": 36498753572121,
+        "question": "How can I Send money to someone else’s True Balance Wallet from my True Balance Wallet?",
+        "answer": "True Balance Wallet offers you an easy way to send Money to your friends in the blink of an eye. Please follow simple & easy steps as below: Open True Balance App Tap on 'Wallet' icon Tap on 'Send Money' option Enter Mobile Number Fill in the amount to be send Tap on 'Next' Tap on ‘Ok’ And you're DONE!",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498781931545-How-can-I-Send-money-to-someone-else-s-True-Balance-Wallet-from-my-True-Balance-Wallet"
+    },
+    {
+        "id": 36498630664601,
+        "section_id": 36498633385241,
+        "question": "Can I repay the loan repayment through the True Balance app on or before the due date?",
+        "answer": "Yes, you can make early payments through the True Balance app. If you repay the loan before the due date, your bank account will not be debited through the eNACH (Electronic National Automated Clearing House) for that month’s EMI. In fact, making early payments provides you with the flexibility to manage your finances and pay off your loan faster.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498630664601-Can-I-repay-the-loan-repayment-through-the-True-Balance-app-on-or-before-the-due-date"
+    },
+    {
+        "id": 36498788222489,
+        "section_id": 36498753572121,
+        "question": "How can I Transfer money from a True Balance Wallet to a Bank Account?",
+        "answer": "Please follow simple & easy steps as below: Tap on 'Wallet' icon on the top right of the home screen Tap on 'Send Money' Tap on 'Bank Account' Enter details (Amount, IFSC Code, Account Number) Click on the Next at bottom to complete the transaction Voila! How Easy is that!",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498788222489-How-can-I-Transfer-money-from-a-True-Balance-Wallet-to-a-Bank-Account"
+    },
+    {
+        "id": 36498666266265,
+        "section_id": 36498633385241,
+        "question": "What will happen if my bank account balance is insufficient on the Loan EMI due date?",
+        "answer": "In case of insufficient bank account balance,your bank might levy bounce charges on your bank account. True Balance/Lenders has no role in levying these charges. Kindly check your bank's charges schedule to know more details.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498666266265-What-will-happen-if-my-bank-account-balance-is-insufficient-on-the-Loan-EMI-due-date"
+    },
+    {
+        "id": 36498797962521,
+        "section_id": 36498753572121,
+        "question": "How much money can I Transfer to Bank in a Month/at a time from a Full KYC PPI?",
+        "answer": "You can Transfer up to Rs 100,000(per beneficiary) to Bank in a month. * Please note that Convenience fee will be additionally debited from your Wallet, as shown during the transactions",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498797962521-How-much-money-can-I-Transfer-to-Bank-in-a-Month-at-a-time-from-a-Full-KYC-PPI"
+    },
+    {
+        "id": 36498795126809,
+        "section_id": 36498753572121,
+        "question": "How much money can I credit/debit in my Wallet in a month for Small PPI?",
+        "answer": "You can credit up to Rs 10,000 in a month, so you can Add and Receive money up to this amount. You can debit up to Rs 10,000 in a month, so you can Send, Transfer, and Recharge up to this amount. In a month you can debit your wallet through recharging or bill pay for an amount not exceeding Rs 10,000.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498795126809-How-much-money-can-I-credit-debit-in-my-Wallet-in-a-month-for-Small-PPI"
+    },
+    {
+        "id": 36498821843609,
+        "section_id": 36498753572121,
+        "question": "Do I need to maintain a minimum balance in my True Balance Wallet?",
+        "answer": "No, there is no minimum balance requirement in your True Balance Wallet.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498821843609-Do-I-need-to-maintain-a-minimum-balance-in-my-True-Balance-Wallet"
+    },
+    {
+        "id": 36498792202265,
+        "section_id": 36498753572121,
+        "question": "How much money can I hold in my Wallet (Full KYC PPI)?",
+        "answer": "You can hold up to Rs 1,00,000.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498792202265-How-much-money-can-I-hold-in-my-Wallet-Full-KYC-PPI"
+    },
+    {
+        "id": 36498763067545,
+        "section_id": 36498753572121,
+        "question": "How much money can I hold in my Wallet (Small PPI)?",
+        "answer": "You can hold up to Rs 10,000.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498763067545-How-much-money-can-I-hold-in-my-Wallet-Small-PPI"
+    },
+    {
+        "id": 36498771920281,
+        "section_id": 36498753572121,
+        "question": "Why am I not able to delete my account/ Why is my request to delete the account canceled?",
+        "answer": "If you didn't submit the required documents properly. Your Loan is running and EMI  is yet to be paid. If you have any pending recharge transaction or transfer.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498771920281-Why-am-I-not-able-to-delete-my-account-Why-is-my-request-to-delete-the-account-canceled"
+    },
+    {
+        "id": 36498799880857,
+        "section_id": 36498753572121,
+        "question": "How to delete/close my True Balance Account?",
+        "answer": "We are sorry for the inconvenience you may have using True Balance and we understand you may not wish to continue your journey and delete/close your True Balance account. To do that, you need to : Tap on 'More’available on Home Page Tap on your name to find “My info” Tap on “Close My Wallet' Ensure that no wallet/ gift card balance/ loan outstanding at the time of request for closure of account. Your request for account deletion has been sent. Disclaimer: Please note that through this process, only your wallet account will be deleted however certain details shall remain with us as per regulatory requirement.",
+        "url": "https://truebalance.zendesk.com/hc/en-us/articles/36498799880857-How-to-delete-close-my-True-Balance-Account"
+    }
+]
